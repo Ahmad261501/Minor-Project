@@ -1,0 +1,36 @@
+What is the primary goal of the College Management System described in the presentation?,To provide a comprehensive web-based application for managing college operations efficiently.
+"The College Management System is designed to bridge the gap between students, faculty, and whom?",The administration.
+What type of traditional system is the College Management System intended to replace?,Manual paper-based systems.
+"According to the problem statement, why is manual management of student and faculty records an issue?",It is time-consuming and inefficient.
+What is a major risk associated with manual data entry for marks and attendance?,A high probability of errors.
+What problem does a lack of centralized data storage create in a manual system?,Data redundancy and inconsistency.
+One objective of the proposed system is to provide a centralized platform for what specific purpose?,Data management.
+The system aims to ensure secure and _____ access to information.,role-based
+"Which module in the College Management System has full control over users, subjects, and branches?",The Admin Module.
+What is the primary function of the Faculty Module?,To manage academic tasks such as student marks and study materials.
+"The proposed system is described as a digital, _____ web application.",cloud-ready
+"What architectural pattern organizes the application into three interconnected parts for handling user interfaces, data, and business logic?",MVC (Model-View-Controller).
+What JavaScript library is used for building the single-page application (SPA) frontend?,React.js.
+How does the React.js frontend communicate with the backend server?,Via REST APIs.
+What technology is used for the backend server to handle business logic?,Node.js with the Express.js framework.
+"What type of database is used in the system, and what is its key advantage mentioned?","MongoDB (a NoSQL database), noted for its flexible document storage."
+"In the technology stack, what tool is used for state management on the frontend?",Redux.
+What CSS framework is utilized for styling the frontend interface?,Tailwind CSS.
+What technology is employed for secure authentication in the College Management System?,JWT (JSON Web Tokens).
+What are two key responsibilities of the Admin module regarding user management?,To register and manage faculty and students.
+What type of academic information can faculty members manage for students?,Student marks (both internal and external).
+What resources are faculty members able to upload through their module?,Study materials and notes.
+What academic records can students view through their module?,Semester-wise marks and results.
+"Besides academic records, what key resources can students download?",Study materials and timetables.
+The database design includes a 'Users' collection that categorizes users into what three roles?,"Admin, Faculty, and Student."
+What kind of relationships are established in the database design between different data collections?,"References between Students, Branches, and Marks."
+What environmental advantage does the proposed system offer?,It is eco-friendly because it is a paperless solution.
+How does the system benefit users in terms of availability?,It offers 24/7 accessibility from anywhere.
+What is a major technical requirement for the system to be operational?,It requires an active internet connection.
+What is one potential challenge during the initial implementation of the system?,The initial setup and data migration can be time-consuming.
+The system's continuous operation is dependent on what external factor?,Server uptime.
+What is a proposed future enhancement for handling fee collection?,Integration with a Payment Gateway.
+How could the system be enhanced to provide real-time alerts to users?,By implementing SMS/Email notifications.
+What technology is suggested for developing a future mobile application for the system?,React Native.
+What future enhancement is proposed to handle common student queries automatically?,An AI Chatbot.
+The conclusion states that the system provides a solid foundation for future _____ expansion.,digital
